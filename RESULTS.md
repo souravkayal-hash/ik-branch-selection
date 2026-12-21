@@ -133,3 +133,12 @@ Results on 150 PLAN2 poses: MH-RP +3.60 [+1.43,+5.84]; P2-RP +3.60; HOME-RP +3.2
 KR16-type model rewritten as URDF (kr16_type.urdf, kr16_type.srdf) and evaluated with Pinocchio; script a9_validation.py, output results_a9_validation.txt.
 FK on 2,000 random in-limit configurations: max 1.1e-11 mm, 1.9e-14 rad. Six task-style path variants from all 10 start vectors: success counts identical (10/10, 10/10, 5/10), max joint difference 3e-7 deg.
 Not MoveIt, not a physical test; same nominal DH and same DLS algorithm in both tracks.
+MoveIt 2 part (plan8/moveit/): inputs (targets_150.csv, paths_q0.csv), moveit_validate.py, compare_moveit.py, kinematics.yaml, README_MOVEIT.md. Prepared, NOT executed.
+
+## A9-C DH-parameter perturbation (plan8/dh_perturbation.py, results_dh_perturbation.txt, 2026-12-21) - exploratory
+Eight modified KR16-type models (a4=0; a3, d4 +-3%; two random +-2% draws). MH - RANDOM_PRINCIPAL +2.5 to +3.9 points (nominal +3.60), all intervals exclude zero (lowest lower bound +0.41); 48-61% of oracle gain recovered; MH never separated from margin or HOME. Section 4.12 and Table 15 of the manuscript.
+
+## A9-B KDL IK cross-check (plan8/kdl_validation.py, results_kdl_validation.txt, 2026-12-21) - exploratory
+Orocos KDL built from source (orocos_kinematics_dynamics master + PyKDL; Eigen from the eigenteam/eigen-git-mirror development head 3.3.90, not 3.4.0, because that tag is not in the mirror). NOT MoveIt.
+FK vs original: 9e-13 mm, 3.7e-8 rad. NR_JL IK on 150 poses: seed at solution 150/150, zero seed 81/150, 3 random seeds 114/150; all solutions in limits, reconstruction < 1e-3 mm.
+Paths from 10 start vectors: forward 10/10, lateral 10/10, circular 5/10 (cubic and quintic), equal to graph and first tracker.

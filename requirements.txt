@@ -1,0 +1,9 @@
+# Versions actually used for the stored results (Python 3.13.18, Ubuntu 24.04).
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.5
+matplotlib==3.11.2
+# plan8 only (independent checks):
+pin==4.1.0          # Pinocchio 4.1.0 (BSD-2)
+# Orocos KDL (PyKDL) is NOT on PyPI in a usable form; built from source, see README.md.
+# MoveIt 2 / ROS 2 scripts in plan8/moveit are provided but were NOT executed.
