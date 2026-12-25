@@ -1,0 +1,19 @@
+== Part A: Stage-1 initial configuration in the G19 KR16-type model (a4 = -35 mm)
+TCP [1159.8     0.   1197.95]
+forward-cubic: 10 vectors at the start, 10 graph-feasible
+forward-quintic: 10 vectors at the start, 10 graph-feasible
+lateral-cubic: 10 vectors at the start, 10 graph-feasible
+lateral-quintic: 10 vectors at the start, 10 graph-feasible
+circular-cubic: 10 vectors at the start, 5 graph-feasible
+circular-quintic: 10 vectors at the start, 5 graph-feasible
+
+== Part B: 150 PLAN2 poses, Stage-1 style paths
+poses 150
+{'RP': 78.6, 'P2': 82.2, 'P3': 80.4, 'HOME': 81.9, 'MH': 82.2, 'ORACLE': 84.8} mean feasible path-combos per pose 5.09 of 6
+  MH-RP: +3.60 [+1.43,+5.84] p=0.0017
+  P2-RP: +3.60 [+1.39,+5.81] p=0.0016
+  HOME-RP: +3.27 [+0.93,+5.68] p=0.0080
+  P3-RP: +1.82 [-0.77,+4.45] p=0.1812
+  MH-HOME: +0.33 [-1.00,+1.56] p=0.7457
+  MH-P2: -0.00 [-1.56,+1.78] p=1.0000
+  share of oracle gain recovered by MH: 58%

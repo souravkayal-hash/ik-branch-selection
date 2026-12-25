@@ -1,0 +1,36 @@
+== path duration T=1 s
+poses 150 analysed 150
+means % {'RP': 63.6, 'P2': 69.9, 'P3': 61.5, 'HOME': 67.5, 'MH': 70.2, 'ORACLE': 72.2, 'RANDOM': 61.7}
+PRIMARY MH - RANDOM_PRINCIPAL: +6.62 [+5.02,+8.27] p=0.0000
+Secondary (Holm over three)
+S1 P2 - RANDOM_PRINCIPAL: +6.29 [+4.67,+7.96] p=0.0000 Holm p=0.0000
+S2 HOME - RANDOM_PRINCIPAL: +3.87 [+2.11,+5.69] p=0.0001 Holm p=0.0001
+S3 P3 - RANDOM_PRINCIPAL: -2.13 [-4.69,+0.38] p=0.1054 Holm p=0.1054
+Non-inferiority (pass if lower 95% bound > -2.0 points)
+N MH - HOME: +2.75 [+1.42,+4.25] PASS
+N MH - P2: +0.33 [-0.33,+1.00] PASS
+Descriptive: MH recovers 77% of the oracle gain over RANDOM_PRINCIPAL
+== path duration T=2 s
+poses 150 analysed 150
+means % {'RP': 65.4, 'P2': 72.4, 'P3': 63.1, 'HOME': 69.8, 'MH': 72.8, 'ORACLE': 75.0, 'RANDOM': 63.3}
+PRIMARY MH - RANDOM_PRINCIPAL: +7.46 [+5.73,+9.24] p=0.0000
+Secondary (Holm over three)
+S1 P2 - RANDOM_PRINCIPAL: +7.04 [+5.37,+8.76] p=0.0000 Holm p=0.0000
+S2 HOME - RANDOM_PRINCIPAL: +4.37 [+2.48,+6.27] p=0.0000 Holm p=0.0001
+S3 P3 - RANDOM_PRINCIPAL: -2.29 [-5.03,+0.37] p=0.1016 Holm p=0.1016
+Non-inferiority (pass if lower 95% bound > -2.0 points)
+N MH - HOME: +3.08 [+1.58,+4.83] PASS
+N MH - P2: +0.42 [-0.33,+1.17] PASS
+Descriptive: MH recovers 77% of the oracle gain over RANDOM_PRINCIPAL
+== path duration T=4 s
+poses 150 analysed 150
+means % {'RP': 66.5, 'P2': 73.3, 'P3': 63.9, 'HOME': 70.7, 'MH': 74.1, 'ORACLE': 76.2, 'RANDOM': 64.3}
+PRIMARY MH - RANDOM_PRINCIPAL: +7.58 [+5.83,+9.37] p=0.0000
+Secondary (Holm over three)
+S1 P2 - RANDOM_PRINCIPAL: +6.83 [+5.13,+8.57] p=0.0000 Holm p=0.0000
+S2 HOME - RANDOM_PRINCIPAL: +4.16 [+2.23,+6.11] p=0.0001 Holm p=0.0001
+S3 P3 - RANDOM_PRINCIPAL: -2.59 [-5.32,+0.07] p=0.0634 Holm p=0.0634
+Non-inferiority (pass if lower 95% bound > -2.0 points)
+N MH - HOME: +3.42 [+1.92,+5.25] PASS
+N MH - P2: +0.75 [-0.08,+1.58] PASS
+Descriptive: MH recovers 78% of the oracle gain over RANDOM_PRINCIPAL

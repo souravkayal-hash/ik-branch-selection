@@ -1,0 +1,11 @@
+poses 150 analysed 150
+means % {'RP': 65.6, 'P2': 72.7, 'P3': 63.6, 'HOME': 70.2, 'MH': 73.6, 'ORACLE': 75.7, 'RANDOM': 63.5}
+PRIMARY MH - RANDOM_PRINCIPAL: +7.98 [+6.20,+9.79] p=0.0000
+Secondary (Holm over three)
+S1 P2 - RANDOM_PRINCIPAL: +7.07 [+5.35,+8.82] p=0.0000 Holm p=0.0000
+S2 HOME - RANDOM_PRINCIPAL: +4.57 [+2.63,+6.51] p=0.0000 Holm p=0.0001
+S3 P3 - RANDOM_PRINCIPAL: -2.02 [-4.79,+0.72] p=0.1565 Holm p=0.1565
+Non-inferiority (pass if lower 95% bound > -2.0 points)
+N MH - HOME: +3.42 [+1.83,+5.25] PASS
+N MH - P2: +0.92 [+0.00,+1.92] PASS
+Descriptive: MH recovers 79% of the oracle gain over RANDOM_PRINCIPAL
