@@ -1,0 +1,1 @@
+KR16-type: one-shot start enumeration 2.4 ms (median 2.4); path-aware: enumeration over 101 waypoints 176 ms + graph pass 2 ms = 178 ms per pose-path (n=30)

@@ -1,0 +1,12 @@
+poses 150 vectors per pose: mean 7.61 dist {2: 7, 3: 9, 4: 13, 5: 9, 6: 23, 7: 8, 8: 14, 9: 20, 10: 20, 11: 7, 12: 20}
+feasible pose-path pairs 987 of 1200
+{'RANDOM': 72.6, 'RANDOM_PRINCIPAL': 74.5, 'P2': 79.9, 'P2n': 79.8, 'P3': 69.7, 'G': 77.3, 'ORACLE': 81.9, 'PATHAWARE_FULL': 82.2, 'LOOK50': 78.7}
+P2-RANDOM: +7.32 [+5.67,+8.98] (n=150)
+P2n-RANDOM: +7.24 [+5.28,+9.08] (n=150)
+P3-RANDOM: -2.93 [-5.64,-0.36] (n=150)
+P2-RANDOM_PRINCIPAL: +4.62 [+2.82,+6.41] (n=143)
+P2n-RANDOM_PRINCIPAL: +4.53 [+2.51,+6.43] (n=143)
+P3-RANDOM_PRINCIPAL: -5.78 [-8.82,-2.83] (n=143)
+P3-P2: -10.25 [-13.67,-7.00] (n=150)
+P2n-P2: -0.08 [-1.75,+1.17] (n=150)
+P2 share of oracle gain over RANDOM 79 %; P3 -31 %

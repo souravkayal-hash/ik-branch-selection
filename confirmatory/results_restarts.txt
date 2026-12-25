@@ -1,0 +1,2 @@
+random-restart successes (excl. restart 0): 876 of 2850
+true branches 684 found 482 recall 0.705 classes 779 duplicate classes 297 poses missing >=1 branch 88

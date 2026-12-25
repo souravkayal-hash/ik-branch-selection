@@ -1,0 +1,30 @@
+478 branch-level failed path tests
+class
+no_solution_at_pose                 162
+solver_artefact_continuable         134
+branch_lost_singular_or_boundary    113
+branch_exits_joint_limits            69
+Name: count, dtype: int64
+failure at first step (solved==1): 116
+                                  margin_last_deg  ...    dmin_deg
+class                                              ...            
+branch_exits_joint_limits                0.137018  ...    0.728645
+branch_lost_singular_or_boundary        33.287883  ...  258.413452
+no_solution_at_pose                     46.680718  ...         NaN
+solver_artefact_continuable             35.885639  ...    6.187951
+
+[4 rows x 4 columns]
+path      class                           
+circular  solver_artefact_continuable         78
+          branch_lost_singular_or_boundary    55
+          no_solution_at_pose                 44
+          branch_exits_joint_limits           22
+forward   no_solution_at_pose                 72
+          solver_artefact_continuable         26
+          branch_lost_singular_or_boundary    24
+          branch_exits_joint_limits           15
+lateral   no_solution_at_pose                 46
+          branch_lost_singular_or_boundary    34
+          branch_exits_joint_limits           32
+          solver_artefact_continuable         30
+Name: count, dtype: int64

@@ -1,0 +1,27 @@
+poses 150 branches 684 vectors 2570
+
+=== PRIMARY: branch level, 8 paths, Newton solver
+  G        80.4%
+  P2       83.7%
+  P3       81.0%
+  ORACLE   86.1%
+  RANDOM   78.5%
+  PRIMARY P2-RANDOM: mean diff +0.0512 (fraction of 8 paths) = +0.409 paths/pose; 95% bootstrap CI [+0.0332, +0.0704]; sign-flip p = 0.0000; wins 57 losses 11 ties 82
+  => primary hypothesis SUPPORTED (p<0.05, positive)
+
+=== SECONDARY (Holm across 4)
+  P3-RANDOM: +0.0245 (+0.196 paths/pose), p=0.0178, W44/L23
+  G-RANDOM: +0.0187 (+0.149 paths/pose), p=0.0851, W45/L23
+  P2-P3: +0.0267 (+0.213 paths/pose), p=0.0332, W22/L14
+  P2-G: +0.0325 (+0.260 paths/pose), p=0.0038, W18/L5
+  Holm-adjusted p: {'P3-RANDOM': np.float64(0.0534), 'G-RANDOM': np.float64(0.0851), 'P2-P3': np.float64(0.0664), 'P2-G': np.float64(0.0153)}
+  ORACLE-RANDOM headroom: 0.603 paths/pose; poses where oracle>random: 68
+
+=== EXPLORATORY
+  vector level P2-RANDOM: +0.616 paths/pose, p=0.0000, W99/L11
+  DLS solver, 3 original paths, branch level: P2 83.3% RANDOM 80.0% ORACLE 85.8%; P2-RANDOM +0.101 paths/pose p=0.0011
+  within-pose Kendall (branch level, 8 paths) margin_deg tau=+0.457 p=0.0005
+  within-pose Kendall (branch level, 8 paths) cond       tau=-0.239 p=0.0005
+  within-pose Kendall (branch level, 8 paths) sigma_min  tau=+0.209 p=0.0005
+
+feasibility: (pose,path) pairs where no branch completes: 163 of 1200

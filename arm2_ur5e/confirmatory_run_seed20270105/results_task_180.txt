@@ -1,0 +1,8 @@
+limits 180 poses with IK 100 of 100 feasible pose-path pairs 482 of 500
+{'RANDOM': 65.0, 'RANDOM_PRINCIPAL': 65.0, 'P2': 89.6, 'P3': 58.8, 'ORACLE': 95.8}
+  P2-RANDOM: +24.57 [+21.75,+27.32]
+  P3-RANDOM: -6.22 [-10.20,-2.37]
+  P2-RANDOM_PRINCIPAL: +24.57 [+21.75,+27.38]
+  P3-RANDOM_PRINCIPAL: -6.22 [-10.17,-2.35]
+  P3-P2: -30.80 [-36.00,-25.60]
+  ORACLE-P2: +6.20 [+4.20,+8.40]

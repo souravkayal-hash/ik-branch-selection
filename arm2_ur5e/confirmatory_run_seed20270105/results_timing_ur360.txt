@@ -1,0 +1,1 @@
+UR5e-type +-360: one-shot start enumeration 2.0 ms; path-aware: enumeration 139 ms + graph 757 ms = 897 ms per pose-path (n=20)

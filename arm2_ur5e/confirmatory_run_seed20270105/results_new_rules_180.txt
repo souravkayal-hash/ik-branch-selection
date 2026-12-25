@@ -1,0 +1,6 @@
+limits 180 {'RANDOM': 69.7, 'RANDOM_PRINCIPAL': 69.7, 'P2': 76.2, 'P3': 75.3, 'P4': 75.6, 'P5': 76.1, 'ORACLE': 82.2}
+  RANDOM_PRINCIPAL-RANDOM +0.00 [+0.00,+0.00]  share of oracle gain 0%
+  P2-RANDOM +6.44 [+4.44,+8.37]  share of oracle gain 52%
+  P3-RANDOM +5.61 [+3.36,+7.84]  share of oracle gain 45%
+  P4-RANDOM +5.86 [+3.44,+8.29]  share of oracle gain 47%
+  P5-RANDOM +6.36 [+4.38,+8.31]  share of oracle gain 51%

@@ -1,0 +1,12 @@
+limits 360 {'RANDOM': 73.1, 'RANDOM_PRINCIPAL': 77.6, 'P2': 76.8, 'P3': 75.8, 'P4': 76.0, 'P5': 76.9, 'ORACLE': 83.6}
+  RANDOM_PRINCIPAL-RANDOM +4.43 [+3.80,+5.10]  share of oracle gain 42%
+  P2-RANDOM +3.69 [+1.86,+5.48]  share of oracle gain 35%
+  P3-RANDOM +2.61 [+0.26,+4.88]  share of oracle gain 25%
+  P4-RANDOM +2.86 [+0.40,+5.25]  share of oracle gain 27%
+  P5-RANDOM +3.77 [+1.90,+5.59]  share of oracle gain 36%
+  against the principal-representation random baseline:
+  P2-RANDOM_PRINCIPAL -0.74 [-2.44,+0.91]
+  P3-RANDOM_PRINCIPAL -1.82 [-4.32,+0.63]
+  P4-RANDOM_PRINCIPAL -1.57 [-4.29,+1.06]
+  P5-RANDOM_PRINCIPAL -0.66 [-2.39,+1.09]
+  oracle gain over RANDOM_PRINCIPAL 6.0

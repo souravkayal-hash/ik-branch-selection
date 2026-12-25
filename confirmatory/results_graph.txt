@@ -1,0 +1,81 @@
+/home/claude/zipwork/final/confirmatory/analysis_graph.py:14: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  for K in (5,10,25,50): V[f'k{K}d{d}_{p}']=V.key.map(g[f'k{K}_d{d}']).astype(bool)
+/home/claude/zipwork/final/confirmatory/analysis_graph.py:14: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  for K in (5,10,25,50): V[f'k{K}d{d}_{p}']=V.key.map(g[f'k{K}_d{d}']).astype(bool)
+/home/claude/zipwork/final/confirmatory/analysis_graph.py:14: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  for K in (5,10,25,50): V[f'k{K}d{d}_{p}']=V.key.map(g[f'k{K}_d{d}']).astype(bool)
+/home/claude/zipwork/final/confirmatory/analysis_graph.py:14: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  for K in (5,10,25,50): V[f'k{K}d{d}_{p}']=V.key.map(g[f'k{K}_d{d}']).astype(bool)
+/home/claude/zipwork/final/confirmatory/analysis_graph.py:13: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  g=G[G.path==p].set_index('key'); V[f'g{d}_{p}']=V.key.map(g[f'ok_d{d}']).astype(bool)
+/home/claude/zipwork/final/confirmatory/analysis_graph.py:14: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  for K in (5,10,25,50): V[f'k{K}d{d}_{p}']=V.key.map(g[f'k{K}_d{d}']).astype(bool)
+/home/claude/zipwork/final/confirmatory/analysis_graph.py:14: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  for K in (5,10,25,50): V[f'k{K}d{d}_{p}']=V.key.map(g[f'k{K}_d{d}']).astype(bool)
+/home/claude/zipwork/final/confirmatory/analysis_graph.py:14: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  for K in (5,10,25,50): V[f'k{K}d{d}_{p}']=V.key.map(g[f'k{K}_d{d}']).astype(bool)
+/home/claude/zipwork/final/confirmatory/analysis_graph.py:14: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  for K in (5,10,25,50): V[f'k{K}d{d}_{p}']=V.key.map(g[f'k{K}_d{d}']).astype(bool)
+/home/claude/zipwork/final/confirmatory/analysis_graph.py:13: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  g=G[G.path==p].set_index('key'); V[f'g{d}_{p}']=V.key.map(g[f'ok_d{d}']).astype(bool)
+/home/claude/zipwork/final/confirmatory/analysis_graph.py:14: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  for K in (5,10,25,50): V[f'k{K}d{d}_{p}']=V.key.map(g[f'k{K}_d{d}']).astype(bool)
+/home/claude/zipwork/final/confirmatory/analysis_graph.py:14: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  for K in (5,10,25,50): V[f'k{K}d{d}_{p}']=V.key.map(g[f'k{K}_d{d}']).astype(bool)
+/home/claude/zipwork/final/confirmatory/analysis_graph.py:14: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  for K in (5,10,25,50): V[f'k{K}d{d}_{p}']=V.key.map(g[f'k{K}_d{d}']).astype(bool)
+/home/claude/zipwork/final/confirmatory/analysis_graph.py:14: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  for K in (5,10,25,50): V[f'k{K}d{d}_{p}']=V.key.map(g[f'k{K}_d{d}']).astype(bool)
+/home/claude/zipwork/final/confirmatory/analysis_graph.py:15: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  for p in ALL: V['n_'+p]=V[p+'_ok'].astype(bool)
+/home/claude/zipwork/final/confirmatory/analysis_graph.py:15: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  for p in ALL: V['n_'+p]=V[p+'_ok'].astype(bool)
+/home/claude/zipwork/final/confirmatory/analysis_graph.py:15: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  for p in ALL: V['n_'+p]=V[p+'_ok'].astype(bool)
+/home/claude/zipwork/final/confirmatory/analysis_graph.py:15: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  for p in ALL: V['n_'+p]=V[p+'_ok'].astype(bool)
+/home/claude/zipwork/final/confirmatory/analysis_graph.py:15: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  for p in ALL: V['n_'+p]=V[p+'_ok'].astype(bool)
+/home/claude/zipwork/final/confirmatory/analysis_graph.py:15: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  for p in ALL: V['n_'+p]=V[p+'_ok'].astype(bool)
+/home/claude/zipwork/final/confirmatory/analysis_graph.py:15: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  for p in ALL: V['n_'+p]=V[p+'_ok'].astype(bool)
+/home/claude/zipwork/final/confirmatory/analysis_graph.py:15: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  for p in ALL: V['n_'+p]=V[p+'_ok'].astype(bool)
+/home/claude/zipwork/final/confirmatory/analysis_graph.py:25: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  V['mr']=V.margin_deg.round(6)
+/home/claude/zipwork/final/confirmatory/analysis_graph.py:27: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  cols=[f'g{d}_{p}' for p in ALL]; V['score']=V[cols].mean(axis=1)
+=== vector level, graph-feasible (delta=5 / 10 deg) vs Newton continuation (Solver 2), 2,570 vectors x 8 paths
+delta 5: graph-feasible 70.8%  Newton-complete 72.2%  graph yes & Newton no 95 (0.5%)  Newton yes & graph no 379
+delta 10: graph-feasible 72.4%  Newton-complete 72.2%  graph yes & Newton no 196 (1.0%)  Newton yes & graph no 154
+
+=== pose-path pairs (1,200): feasible for at least one vector
+delta 5: graph-feasible pairs 1010/1200   Newton-feasible pairs 1027/1200
+delta 10: graph-feasible pairs 1024/1200   Newton-feasible pairs 1027/1200
+
+=== rules with solver-free graph outcome, delta 5 deg, vector level, 150 poses (mean fraction of 8 paths completed)
+RANDOM            73.7
+P2                81.1
+P3                77.6
+G                 77.8
+ORACLE_pose       83.8
+LOOK5             75.9
+LOOK10            76.3
+LOOK25            77.9
+LOOK50            80.6
+PATHAWARE_FULL    84.2
+P2-RANDOM +7.36 points, 95% CI [+5.47, +9.34]; share of pose-level oracle gain: 73%; share of path-aware gain: 70%
+
+=== rules with solver-free graph outcome, delta 10 deg, vector level, 150 poses (mean fraction of 8 paths completed)
+RANDOM            74.9
+P2                82.2
+P3                78.4
+G                 79.2
+ORACLE_pose       85.0
+LOOK5             76.8
+LOOK10            77.4
+LOOK25            79.0
+LOOK50            81.7
+PATHAWARE_FULL    85.3
+P2-RANDOM +7.27 points, 95% CI [+5.44, +9.20]; share of pose-level oracle gain: 72%; share of path-aware gain: 70%
