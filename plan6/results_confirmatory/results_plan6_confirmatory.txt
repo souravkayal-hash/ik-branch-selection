@@ -1,0 +1,24 @@
+settings found: {'PUMA': 147, 'UR5e180': 150, 'UR5e360': 150, 'Task': 100}
+
+== Primary (each alpha 0.05, two-sided permutation test)
+P-A task cell: MH - P2: +4.60 [+3.00,+6.40] p=0.0000
+P-B UR5e +-360: MH - P2: +1.67 [+0.17,+3.33] p=0.0544
+
+== Secondary (Holm over three)
+S1 PUMA: MH - RANDOM_PRINCIPAL: +3.87 [+2.19,+5.58] p=0.0000 Holm p=0.0000
+S2 UR5e +-180: MH - RANDOM_PRINCIPAL: +5.80 [+3.91,+7.65] p=0.0000 Holm p=0.0000
+S3 task cell: MH - RANDOM_PRINCIPAL: +8.10 [+6.70,+9.50] p=0.0000 Holm p=0.0000
+
+== Non-inferiority (pass if lower 95% bound > -2.0 points)
+N PUMA: MH - HOME: +0.26 [-1.28,+1.70] PASS
+N PUMA: MH - P2: +0.60 [-0.26,+1.53] PASS
+N UR5e +-180: MH - HOME: +1.67 [-0.42,+3.83] PASS
+N UR5e +-180: MH - P2: +0.92 [+0.17,+1.83] PASS
+N UR5e +-360: MH - HOME: +0.25 [-0.83,+1.58] PASS
+N task cell: MH - HOME: +1.40 [+0.60,+2.40] PASS
+
+== Descriptive means (percent)
+PUMA {'RP': 73.0, 'P2': 76.3, 'HOME': 76.6, 'MH': 76.9}
+UR5e180 {'RP': 74.4, 'P2': 79.3, 'HOME': 78.6, 'MH': 80.2}
+UR5e360 {'RP': 82.1, 'P2': 80.8, 'HOME': 82.2, 'MH': 82.4}
+Task {'RP': 87.5, 'P2': 91.0, 'HOME': 94.2, 'MH': 95.6}

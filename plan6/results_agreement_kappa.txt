@@ -1,0 +1,7 @@
+IRB 120 (executor 5 deg vs graph 5 deg): pairs 10512, agreement 99.51%, kappa 0.990, executor-only 52, graph-only 0, graph success 51.2%, executor success 51.7%
+KR16 (executor 10 deg vs graph 10 deg): pairs 20560, agreement 99.30%, kappa 0.983, executor-only 0, graph-only 143, graph success 72.4%, executor success 71.7%
+KR16 (executor 10 deg vs graph 5 deg): pairs 20560, agreement 98.80%, kappa 0.971, executor-only 215, graph-only 32, graph success 70.8%, executor success 71.7%
+UR5e 180 (executor 10 deg vs graph 10 deg): pairs 8288, agreement 99.87%, kappa 0.996, executor-only 0, graph-only 11, graph success 76.1%, executor success 76.0%
+UR5e 180 (executor 10 deg vs graph 5 deg): pairs 8288, agreement 99.77%, kappa 0.994, executor-only 15, graph-only 4, graph success 75.9%, executor success 76.0%
+UR5e 360 (executor 10 deg vs graph 10 deg): pairs 530432, agreement 99.86%, kappa 0.995, executor-only 0, graph-only 768, graph success 80.3%, executor success 80.2%
+UR5e 360 (executor 10 deg vs graph 5 deg): pairs 530432, agreement 99.63%, kappa 0.988, executor-only 1536, graph-only 416, graph success 79.9%, executor success 80.2%

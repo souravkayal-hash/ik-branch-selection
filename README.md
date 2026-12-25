@@ -1,7 +1,6 @@
 # One-shot IK branch selection for Cartesian paths: code, data and validation package
 
-> **Pre-registration.** The analysis plans (PLAN2 to PLAN7) were committed before the runs in an earlier repository, https://github.com/souravkayal-hash/ik-branch-selection, at commits 028aa2fe, f2c0aa7e, 6f2ceac7 and c7b34082 (the first eight characters of each hash). That repository is kept unchanged. This repository is the complete code and data archive.
-
+> **Pre-registration.** The analysis plans (PLAN2 to PLAN7) were committed before the runs, at commits 028aa2fe, f2c0aa7e, 6f2ceac7 and c7b34082 (first eight characters of each hash). They are in the history of this repository.
 
 Companion archive for the manuscript on IK branch selection for four nominal six-axis arm models
 (KR16-type, PUMA-type, UR5e-type, IRB120-type) and one task cell.
@@ -39,4 +38,4 @@ Use `python3 -I`.
 - Large CSVs (about 60 MB each) are included.
 
 ## Licence
-Code: MIT (see `LICENSE`). A separate licence for data and results has not been chosen; none is stated here.
+Code: see `LICENSE`. A separate licence for data and results has not been chosen; none is stated here.
